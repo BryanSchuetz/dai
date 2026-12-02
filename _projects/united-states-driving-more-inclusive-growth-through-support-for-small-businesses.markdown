@@ -5,7 +5,7 @@ summary: The Mastercard Center for Inclusive Growth commissioned DAI to help sha
   manage, and grow one of its signature initiatives focused on small businesses in
   the United States.
 start: 2022
-end: 2026
+end: 2027
 client: 'The Mastercard Center for Inclusive Growth '
 solutions:
 - Corporate Consulting
