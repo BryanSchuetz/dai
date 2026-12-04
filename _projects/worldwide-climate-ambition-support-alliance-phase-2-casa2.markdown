@@ -12,6 +12,9 @@ solutions:
 - Governance
 regions: Worldwide
 country: Worldwide
+promos:
+- title: 'BLOG: From Climate Science to Climate Investment'
+  link: https://dai-global-developments.com/articles/from-climate-science-to-climate-investment/
 ---
 
 Often, those countries most vulnerable to changes in climate have fewer resources to mitigate against the devasting impact that these changes have on their communities. These same countries also often have less influencing power in international negotiations and related multilateral fora, where decisions are made on what global commitments and measures will be taken to address the impact.  

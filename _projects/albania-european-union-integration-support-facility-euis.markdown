@@ -5,7 +5,7 @@ summary: 'The EUIS facility strengthens Albania’s institutional capacity to ma
   EU negotiations and support the implementation of the Growth Plan, thereby accelerating
   integration. '
 start: 2024
-end: 2027
+end: 2028
 client: European Union
 solutions:
 - Governance

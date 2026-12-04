@@ -15,6 +15,9 @@ solutions:
 - Climate Change Adaptation and Mitigation
 regions: Asia and the Pacific
 country: Pakistan
+promos:
+- title: From Climate Science to Climate Investment
+  link: https://dai-global-developments.com/articles/from-climate-science-to-climate-investment/
 ---
 
 The global Climate Finance Accelerator (CFA) is a four-year technical assistance programme funded by the U.K. Department for Energy Security and Net Zero and contracted by PricewaterhouseCoopers. DAI, as a subcontractor, is delivering the first two phases of the CFA activities in Pakistan by convening a wide variety of stakeholders, including project developers, banks and other finance providers, and government representatives.  
