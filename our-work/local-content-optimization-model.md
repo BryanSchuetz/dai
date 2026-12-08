@@ -12,7 +12,7 @@ layout: default
 
 # Local Content Optimization Model (LCOM)
 
-DAI's [Sustainable Business Group (SBG)](/our-work/solutions/sustainable-business) developed LCOM as a custom tool to support data-driven decision-making around local content procurement strategy. Using LCOM, we analyze the supply and demand for local goods, services, and labor and build strategies to tap into them. LCOM seamlessly integrates with our suite of services to provide comprehensive and fully functional solutions for our clients in the countries where they work. [Read the brochure.](/uploads/SBG%20Industrial%20Baseline%20Study%20Flyer%20(1).pdf)
+DAI developed LCOM as a custom tool to support data-driven decision-making around local content procurement strategy. Using LCOM, we analyze the supply and demand for local goods, services, and labor and build strategies to tap into them. LCOM seamlessly integrates with our suite of services to provide comprehensive and fully functional solutions for our clients in the countries where they work. [Read the brochure.](/uploads/SBG%20Industrial%20Baseline%20Study%20Flyer%20(1).pdf)
 
 ![LCOM Dual.jpg](/uploads/LCOM%20Dual.jpg)
 
@@ -40,4 +40,4 @@ LCOM's forecasts sync directly to SBG's Supplier Registration Portal (SRP) and [
 
 ## Arrange a demonstration
 
-Please contact [Luke Kozumbo](mailto:Luke_Kozumbo@dai.com), to arrange a demonstration at your convenience.  
+Please contact [Jared Vale](mailto:jared_vale@dai.com), to arrange a demonstration at your convenience.  
