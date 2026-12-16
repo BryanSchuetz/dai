@@ -5,6 +5,8 @@ promos:
   link: https://dai-assets.s3.amazonaws.com/policies/v4.0_2025_DAI_Code-of-Conduct.pdf
 - title: Modern Slavery Statement
   link: https://dai-assets.s3.amazonaws.com/policies/2025%20Modern%20Slavery%20Statement.pdf
+- title: Carbon Reduction Plan
+  link: "/uploads/DAI%20Global%20UK%20Carbon%20Reduction%20Plan%20July%202026.pdf"
 summary: DAI implements stringent policies and processes to ensure that our projects
   succeed in a compliant and ethical manner, and our employees play a pivotal role
   in upholding DAI’s high standards.
